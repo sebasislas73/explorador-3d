@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  font-family: Arial;
+}
+
+canvas {
+  display: block;
+}
+
+.instructions {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(10,10,30,0.8);
+  color: cyan;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(10,10,30,0.9);
+  color: cyan;
+  text-align: center;
+}
